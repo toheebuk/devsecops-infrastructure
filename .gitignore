@@ -1,0 +1,19 @@
+
+
+
+# ignore the terraform directory
+*.terraform/
+
+# ignore the variables
+*.tfvars
+
+# ignore the statefile
+*.tfstate 
+*.tfstate.*
+
+#ignore the tfvar.json
+*.tfvars.json 
+
+#ignore the variables.tf
+*.variables.tf
+
