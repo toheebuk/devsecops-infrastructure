@@ -14,5 +14,6 @@ output "public_subnets" {
 output "vpc_cidr_block" {
   value       = module.my-app-vpc.vpc_cidr_block
   description = "The CIDR block of the VPC"
-
 }
+
+
