@@ -6,7 +6,7 @@ terraform {
     key          = "lab/terraform.tfstate"
     region       = "eu-west-2"
     encrypt      = true
-    use_lockfile = true
+    use_lockfile = false 
     kms_key_id   = "arn:aws:kms:eu-west-2:212611343375:key/d09cbafe-7742-4ddf-baa8-bc8f295350dd"
   }
 } 

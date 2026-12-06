@@ -12,7 +12,7 @@ module "eks" {
   endpoint_private_access = true
   endpoint_public_access  = false
 
-  # Lab administrator access; verify the execution identity before applying.
+ 
   enable_cluster_creator_admin_permissions = true
   enable_irsa                              = true
 
