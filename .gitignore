@@ -16,4 +16,7 @@
 
 #ignore the variables.tf
 *.variables.tf
+# Crash logs
+crash.log
+crash.*.log
 
